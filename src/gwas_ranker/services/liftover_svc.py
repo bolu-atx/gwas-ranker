@@ -4,7 +4,7 @@ import logging
 
 from liftover import get_lifter
 
-from variant_genie.models import LDProxySet, Variant
+from gwas_ranker.models import LDProxySet, Variant
 
 logger = logging.getLogger(__name__)
 

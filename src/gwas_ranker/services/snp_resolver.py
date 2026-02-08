@@ -6,7 +6,7 @@ from pathlib import Path
 
 import requests
 
-from variant_genie.models import Variant
+from gwas_ranker.models import Variant
 
 logger = logging.getLogger(__name__)
 

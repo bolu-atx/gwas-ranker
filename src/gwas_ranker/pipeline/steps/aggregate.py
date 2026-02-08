@@ -6,9 +6,9 @@ from typing import Any
 
 import pandas as pd
 
-from variant_genie.config import PipelineConfig
-from variant_genie.models import LDProxySet, VariantScore
-from variant_genie.pipeline.step_base import PipelineStep
+from gwas_ranker.config import PipelineConfig
+from gwas_ranker.models import LDProxySet, VariantScore
+from gwas_ranker.pipeline.step_base import PipelineStep
 
 logger = logging.getLogger(__name__)
 

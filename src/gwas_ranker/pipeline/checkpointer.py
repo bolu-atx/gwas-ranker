@@ -6,7 +6,7 @@ from dataclasses import asdict
 from pathlib import Path
 from typing import Any
 
-from variant_genie.models import LDProxy, LDProxySet, Variant, VariantScore
+from gwas_ranker.models import LDProxy, LDProxySet, Variant, VariantScore
 
 logger = logging.getLogger(__name__)
 

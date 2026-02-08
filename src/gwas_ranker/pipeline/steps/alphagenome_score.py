@@ -4,10 +4,10 @@ import logging
 from pathlib import Path
 from typing import Any
 
-from variant_genie.config import PipelineConfig
-from variant_genie.models import LDProxySet, Variant, VariantScore
-from variant_genie.pipeline.step_base import PipelineStep
-from variant_genie.services.alphagenome_client import AlphaGenomeClient
+from gwas_ranker.config import PipelineConfig
+from gwas_ranker.models import LDProxySet, Variant, VariantScore
+from gwas_ranker.pipeline.step_base import PipelineStep
+from gwas_ranker.services.alphagenome_client import AlphaGenomeClient
 
 logger = logging.getLogger(__name__)
 

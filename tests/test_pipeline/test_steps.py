@@ -6,7 +6,7 @@ from unittest.mock import MagicMock, patch
 
 import pytest
 
-from variant_genie.config import (
+from gwas_ranker.config import (
     AlphaGenomeConfig,
     InputConfig,
     LDConfig,
@@ -15,10 +15,10 @@ from variant_genie.config import (
     PipelineConfig,
     ReferenceDataConfig,
 )
-from variant_genie.models import LDProxy, LDProxySet, Variant, VariantScore
-from variant_genie.pipeline.checkpointer import Checkpointer
-from variant_genie.pipeline.steps.aggregate import AggregateStep
-from variant_genie.pipeline.steps.parse_input import ParseInputStep, _read_snp_file
+from gwas_ranker.models import LDProxy, LDProxySet, Variant, VariantScore
+from gwas_ranker.pipeline.checkpointer import Checkpointer
+from gwas_ranker.pipeline.steps.aggregate import AggregateStep
+from gwas_ranker.pipeline.steps.parse_input import ParseInputStep, _read_snp_file
 
 
 @pytest.fixture
@@ -55,7 +55,7 @@ class TestReadSNPFile:
 
 
 class TestParseInputStep:
-    @patch("variant_genie.pipeline.steps.parse_input.SNPResolver")
+    @patch("gwas_ranker.pipeline.steps.parse_input.SNPResolver")
     def test_resolves_variants(self, mock_resolver_cls, mock_config):
         mock_resolver = MagicMock()
         mock_resolver_cls.return_value = mock_resolver
@@ -70,7 +70,7 @@ class TestParseInputStep:
         assert len(context["variants"]) == 2
         assert context["variants"][0].rsid == "rs12345"
 
-    @patch("variant_genie.pipeline.steps.parse_input.SNPResolver")
+    @patch("gwas_ranker.pipeline.steps.parse_input.SNPResolver")
     def test_skips_failed_resolution(self, mock_resolver_cls, mock_config):
         mock_resolver = MagicMock()
         mock_resolver_cls.return_value = mock_resolver

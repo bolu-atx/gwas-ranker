@@ -1,4 +1,4 @@
-# variant-genie
+# gwas-ranker
 
 GWAS variant prioritization via AlphaGenome. Takes lead SNPs from GWAS, expands them to LD proxies via PLINK2 + 1000 Genomes Phase 3, lifts coordinates to hg38, scores all variants with AlphaGenome, and produces ranked prioritization tables.
 
@@ -23,19 +23,19 @@ uv sync --extra alphagenome
 
 ```bash
 # Run full pipeline
-variant-genie run --config config.yaml
+gwas-ranker run --config config.yaml
 
 # Resume interrupted run (automatic)
-variant-genie run --config config.yaml
+gwas-ranker run --config config.yaml
 
 # Force fresh run
-variant-genie run --config config.yaml --no-resume
+gwas-ranker run --config config.yaml --no-resume
 
 # Validate config
-variant-genie validate --config config.yaml
+gwas-ranker validate --config config.yaml
 
 # Check pipeline status
-variant-genie status --output-dir ./results
+gwas-ranker status --output-dir ./results
 ```
 
 ## Configuration

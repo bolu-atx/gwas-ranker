@@ -6,14 +6,14 @@ from typing import Any
 from rich.console import Console
 from rich.progress import Progress, SpinnerColumn, TextColumn
 
-from variant_genie.config import PipelineConfig
-from variant_genie.pipeline.checkpointer import Checkpointer
-from variant_genie.pipeline.step_base import PipelineStep
-from variant_genie.pipeline.steps.aggregate import AggregateStep
-from variant_genie.pipeline.steps.alphagenome_score import AlphaGenomeScoreStep
-from variant_genie.pipeline.steps.ld_expansion import LDExpansionStep
-from variant_genie.pipeline.steps.liftover import LiftoverStep
-from variant_genie.pipeline.steps.parse_input import ParseInputStep
+from gwas_ranker.config import PipelineConfig
+from gwas_ranker.pipeline.checkpointer import Checkpointer
+from gwas_ranker.pipeline.step_base import PipelineStep
+from gwas_ranker.pipeline.steps.aggregate import AggregateStep
+from gwas_ranker.pipeline.steps.alphagenome_score import AlphaGenomeScoreStep
+from gwas_ranker.pipeline.steps.ld_expansion import LDExpansionStep
+from gwas_ranker.pipeline.steps.liftover import LiftoverStep
+from gwas_ranker.pipeline.steps.parse_input import ParseInputStep
 
 logger = logging.getLogger(__name__)
 

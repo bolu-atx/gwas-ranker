@@ -5,8 +5,8 @@ import subprocess
 import tempfile
 from pathlib import Path
 
-from variant_genie.config import LDConfig, ReferenceDataConfig
-from variant_genie.models import LDProxy, LDProxySet, Variant
+from gwas_ranker.config import LDConfig, ReferenceDataConfig
+from gwas_ranker.models import LDProxy, LDProxySet, Variant
 
 logger = logging.getLogger(__name__)
 

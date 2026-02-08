@@ -9,8 +9,8 @@ from rich.console import Console
 from rich.logging import RichHandler
 from rich.table import Table
 
-from variant_genie.config import load_config
-from variant_genie.pipeline.orchestrator import PipelineOrchestrator
+from gwas_ranker.config import load_config
+from gwas_ranker.pipeline.orchestrator import PipelineOrchestrator
 
 console = Console()
 
@@ -25,9 +25,9 @@ def setup_logging(verbose: bool = False) -> None:
 
 
 @click.group()
-@click.version_option(package_name="variant-genie")
+@click.version_option(package_name="gwas-ranker")
 def cli() -> None:
-    """variant-genie: GWAS variant prioritization via AlphaGenome."""
+    """gwas-ranker: GWAS variant prioritization via AlphaGenome."""
 
 
 @cli.command()

@@ -1,4 +1,4 @@
-# Sample lead SNPs for variant-genie
+# Sample lead SNPs for gwas-ranker
 # One identifier per line: rsID or chr:pos format
 rs12345
 rs6789

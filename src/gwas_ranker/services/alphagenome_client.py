@@ -7,8 +7,8 @@ from typing import Any
 
 from tenacity import retry, stop_after_attempt, wait_exponential
 
-from variant_genie.config import AlphaGenomeConfig
-from variant_genie.models import Variant, VariantScore
+from gwas_ranker.config import AlphaGenomeConfig
+from gwas_ranker.models import Variant, VariantScore
 
 logger = logging.getLogger(__name__)
 

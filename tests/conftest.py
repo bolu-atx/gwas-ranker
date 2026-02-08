@@ -4,7 +4,7 @@ from pathlib import Path
 
 import pytest
 
-from variant_genie.models import LDProxy, LDProxySet, Variant, VariantScore
+from gwas_ranker.models import LDProxy, LDProxySet, Variant, VariantScore
 
 FIXTURES_DIR = Path(__file__).parent / "fixtures"
 

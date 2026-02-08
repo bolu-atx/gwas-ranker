@@ -3,7 +3,7 @@ from __future__ import annotations
 from abc import ABC, abstractmethod
 from typing import Any
 
-from variant_genie.config import PipelineConfig
+from gwas_ranker.config import PipelineConfig
 
 
 class PipelineStep(ABC):

@@ -1,5 +1,5 @@
 [project]
-name = "variant-genie"
+name = "gwas-ranker"
 version = "0.1.0"
 description = "GWAS variant prioritization via AlphaGenome"
 readme = "README.md"
@@ -20,7 +20,7 @@ dependencies = [
 ]
 
 [project.scripts]
-variant-genie = "variant_genie.cli:cli"
+gwas-ranker = "gwas_ranker.cli:cli"
 
 [project.optional-dependencies]
 alphagenome = ["alphagenome"]

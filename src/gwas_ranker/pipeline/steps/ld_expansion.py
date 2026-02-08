@@ -5,10 +5,10 @@ import tempfile
 from pathlib import Path
 from typing import Any
 
-from variant_genie.config import PipelineConfig
-from variant_genie.models import LDProxySet, Variant
-from variant_genie.pipeline.step_base import PipelineStep
-from variant_genie.services.plink import PLINKService
+from gwas_ranker.config import PipelineConfig
+from gwas_ranker.models import LDProxySet, Variant
+from gwas_ranker.pipeline.step_base import PipelineStep
+from gwas_ranker.services.plink import PLINKService
 
 logger = logging.getLogger(__name__)
 

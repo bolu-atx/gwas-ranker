@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from variant_genie.models import LDProxy, LDProxySet, Variant, VariantScore
+from gwas_ranker.models import LDProxy, LDProxySet, Variant, VariantScore
 
 
 class TestVariant:
