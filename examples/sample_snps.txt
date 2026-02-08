@@ -1,0 +1,7 @@
+# Sample lead SNPs for variant-genie
+# One identifier per line: rsID or chr:pos format
+rs12345
+rs6789
+rs1234567
+chr1:12345678
+chr6:32000000

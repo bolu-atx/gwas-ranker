@@ -1,0 +1,25 @@
+input:
+  snp_file: ./tests/fixtures/sample_snps.txt
+  format: auto
+
+reference_data:
+  plink2_binary: plink2
+  kg_phase3_dir: /tmp/fake_1kg
+
+ld:
+  population: EUR
+  r2_threshold: 0.8
+  window_kb: 500
+
+liftover:
+  on_unmapped: skip
+
+alphagenome:
+  api_key: test-key
+  sequence_length: 500KB
+  max_retries: 1
+  retry_base_delay: 0.1
+
+output:
+  output_dir: /tmp/test_results
+  formats: [csv, tsv]

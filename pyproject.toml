@@ -1,0 +1,31 @@
+[project]
+name = "variant-genie"
+version = "0.1.0"
+description = "GWAS variant prioritization via AlphaGenome"
+readme = "README.md"
+authors = [
+    { email = "bo@bolu.dev" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "click>=8.0",
+    "pydantic>=2.0",
+    "pandas>=2.0",
+    "anndata>=0.9",
+    "pyyaml>=6.0",
+    "liftover>=1.1",
+    "tenacity>=8.0",
+    "rich>=13.0",
+    "requests>=2.28",
+]
+
+[project.scripts]
+variant-genie = "variant_genie.cli:cli"
+
+[project.optional-dependencies]
+alphagenome = ["alphagenome"]
+dev = ["pytest>=7.0", "pytest-mock>=3.0"]
+
+[build-system]
+requires = ["uv_build>=0.9.10,<0.10.0"]
+build-backend = "uv_build"

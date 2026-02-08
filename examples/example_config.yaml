@@ -1,0 +1,37 @@
+input:
+  snp_file: ./lead_snps.txt
+  format: auto                    # auto | rsid | coordinate
+
+reference_data:
+  plink2_binary: plink2           # path to plink2 executable
+  kg_phase3_dir: /data/1kg_phase3 # directory with per-chr pgen/pvar/psam files
+
+ld:
+  population: EUR
+  r2_threshold: 0.8
+  window_kb: 500
+
+liftover:
+  on_unmapped: skip               # skip | error
+
+alphagenome:
+  api_key: ${ALPHAGENOME_API_KEY} # resolved from env var
+  sequence_length: 500KB
+  modalities:
+    - RNA_SEQ
+    - CAGE
+    - ATAC
+    - DNASE
+    - CHIP_HISTONE
+    - CHIP_TF
+    - SPLICE_SITES
+    - SPLICE_SITE_USAGE
+    - SPLICE_JUNCTIONS
+    - CONTACT_MAPS
+    - PROCAP
+  max_retries: 5
+  retry_base_delay: 1.0
+
+output:
+  output_dir: ./results
+  formats: [csv, tsv, anndata]

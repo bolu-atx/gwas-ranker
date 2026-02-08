@@ -1,0 +1,4 @@
+# Test SNP list
+rs12345
+rs6789
+chr1:12345678
